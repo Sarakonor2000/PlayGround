@@ -1,4 +1,8 @@
 {
-  "scripts": { "start": "npx --yes serve -l 3002 .", "dev": "npx --yes serve -l 3002 ." },
-  "devDependencies": { "serve": "latest" }
+  "name": "iron-horizon",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "node build.js"
+  }
 }
